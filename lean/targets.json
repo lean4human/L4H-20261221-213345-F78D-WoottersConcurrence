@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "78fabd001b6948c59d06a221ac5d938e9ccbe3aabc9665180e2f88c9ff4723fc",
-      "source": {
-        "revision": "bbff4670ac7e82317b64cc8d7ec8f7aacb24fec0",
-        "path": "README.md",
-        "sha256": "a3af9f3fdd7ec6dcc3b4996ebbda87b55e90a01bbc7fd47049227ab1a5a7a626",
-        "authors": [
-          "William K. Wootters"
-        ],
-        "locator": "Page 7, Section III, Example 3, Wootters concurrence formula",
-        "prior_credit": "William K. Wootters proved the formula and its general convex-roof characterization in his 1997 preprint and 1998 journal article. Yang, Xu, Fei and Luo use it in Example three."
-      },
       "reading": {
         "en": {
           "statement": "For every two-qubit density matrix $\\rho$, its convex-roof concurrence equals $\\max(0,r_1-r_2-r_3-r_4)$, where the $r_i$ are the decreasingly ordered square roots of the eigenvalues of $\\rho\\widetilde\\rho$, and $\\widetilde\\rho=(Y\\otimes Y)\\overline\\rho(Y\\otimes Y)$.",
@@ -35,7 +23,43 @@
           "title": "两量子比特混态的 Wootters 并发度公式",
           "value": "按照原文给出有限维数学模型，并保存完整定义和证明范围。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "All normalized inputs in the stated finite dimensions, including zero Schmidt coefficients and rank-deficient states, are included. The denominator is positive by the dimension hypotheses.",
+        "correspondence": {
+          "conclusion": "For every two-qubit density matrix $\\rho$, its convex-roof concurrence equals $\\max(0,r_1-r_2-r_3-r_4)$, where the $r_i$ are the decreasingly ordered square roots of the eigenvalues of $\\rho\\widetilde\\rho$, and $\\widetilde\\rho=(Y\\otimes Y)\\overline\\rho(Y\\otimes Y)$.",
+          "correspondence": "The source applies this prior theorem to compute the noise samples. The spectral representation agrees with Wootters’s original Hermitian matrix formula and includes singular density matrices.",
+          "definitions": "Concurrence of a pure branch is twice the absolute value of the determinant of its coefficient matrix. Mixed concurrence is its finite convex roof. The roots are computed as singular values of the product of the positive square roots of the density and spin-flipped density. The maximum root is used to express the decreasing-order formula.",
+          "hypotheses": "Concurrence of a pure branch is twice the absolute value of the determinant of its coefficient matrix. Mixed concurrence is its finite convex roof. The roots are computed as singular values of the product of the positive square roots of the density and spin-flipped density. The maximum root is used to express the decreasing-order formula.",
+          "reviewer": "site-review-b3SxODJvikG2wv6K48ECi1WgLbwdvED2DYveakrun_s",
+          "scope": "Page 7, Section III, Example 3, Wootters concurrence formula",
+          "source_statement": "For every two-qubit density matrix $\\rho$, its convex-roof concurrence equals $\\max(0,r_1-r_2-r_3-r_4)$, where the $r_i$ are the decreasingly ordered square roots of the eigenvalues of $\\rho\\widetilde\\rho$, and $\\widetilde\\rho=(Y\\otimes Y)\\overline\\rho(Y\\otimes Y)$."
+        },
+        "dependencies": "Mathlib finite matrices, real square roots, finite sums and the spectrum of Hermitian matrices as applicable.",
+        "domains": "Concurrence of a pure branch is twice the absolute value of the determinant of its coefficient matrix. Mixed concurrence is its finite convex roof. The roots are computed as singular values of the product of the positive square roots of the density and spin-flipped density. The maximum root is used to express the decreasing-order formula.",
+        "evidence": {
+          "audit_sha256": "42522d3570582c5d652236f945cd1037e071da9ca83db81f57e51e7f71f69ff1",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a343dbd348c81b88fc04575a0789f429fdee9288a01a13a2989301d369c8afab"
+        },
+        "nonvacuity": "A normalized computational product state supplies an admissible branch; ordinary pure-state decompositions provide valid density matrices.",
+        "preparer": "site-publication-bbff4670ac7e82317b64cc8d7ec8f7aacb24fec0",
+        "reviewer": "site-review-b3SxODJvikG2wv6K48ECi1WgLbwdvED2DYveakrun_s",
+        "source_sha256": "a3af9f3fdd7ec6dcc3b4996ebbda87b55e90a01bbc7fd47049227ab1a5a7a626",
+        "target_digest": "78fabd001b6948c59d06a221ac5d938e9ccbe3aabc9665180e2f88c9ff4723fc"
+      },
+      "source": {
+        "authors": [
+          "William K. Wootters"
+        ],
+        "locator": "Page 7, Section III, Example 3, Wootters concurrence formula",
+        "path": "README.md",
+        "prior_credit": "William K. Wootters proved the formula and its general convex-roof characterization in his 1997 preprint and 1998 journal article. Yang, Xu, Fei and Luo use it in Example three.",
+        "revision": "bbff4670ac7e82317b64cc8d7ec8f7aacb24fec0",
+        "sha256": "a3af9f3fdd7ec6dcc3b4996ebbda87b55e90a01bbc7fd47049227ab1a5a7a626"
+      },
+      "state": "ready",
+      "target_digest": "78fabd001b6948c59d06a221ac5d938e9ccbe3aabc9665180e2f88c9ff4723fc"
     }
   }
 }

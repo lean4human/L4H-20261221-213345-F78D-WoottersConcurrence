@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A computational-basis product density gives all radii zero, whereas a Bell state gives radii one, zero, zero, zero.",
+      "clause": "woottersConcurrence",
+      "conclusion": "The maximum of zero and twice the greatest radius minus the sum of all four radii equals the stated ordered difference.",
+      "definitions": "The concurrence is the infimum of averages of twice the modulus of the pure coefficient determinant. The spin flip conjugates entrywise and multiplies on each side by the tensor product of the Pauli Y matrices.",
+      "dependencies": "For the product of the two positive square roots, the squared singular values are the eigenvalues of the positive Gram product. Its positive square root is the operator used in Wootters's alternate expression.",
+      "hypotheses": "Positivity and trace one define a density matrix and ensure that the ordinary and spin-flipped positive square roots represent the intended matrices.",
+      "nonvacuity": "Both product and Bell density matrices supply explicit states in the quantified domain, including rank-deficient states.",
+      "quantifiers": "The target ranges over all positive semidefinite trace-one matrices on the two-qubit space, including singular and mixed densities.",
+      "scope_and_credit": "The assigned Example 3 reports this formula. Wootters gives Equation 10 on page four of the cited second arXiv version and proves the necessary ensemble bounds in the following pages.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a343dbd348c81b88fc04575a0789f429fdee9288a01a13a2989301d369c8afab",
+  "repository": "lean4human/L4H-20261221-213345-F78D-WoottersConcurrence",
+  "reviewer_operation": "site-review-b3SxODJvikG2wv6K48ECi1WgLbwdvED2DYveakrun_s",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The target ranges over all positive semidefinite trace-one matrices on the two-qubit space, including singular and mixed densities. The concurrence is the infimum of averages of twice the modulus of the pure coefficient determinant. The spin flip conjugates entrywise and multiplies on each side by the tensor product of the Pauli Y matrices. Positivity and trace one define a density matrix and ensure that the ordinary and spin-flipped positive square roots represent the intended matrices. The maximum of zero and twice the greatest radius minus the sum of all four radii equals the stated ordered difference. A computational-basis product density gives all radii zero, whereas a Bell state gives radii one, zero, zero, zero.",
+  "source_digest": "a3af9f3fdd7ec6dcc3b4996ebbda87b55e90a01bbc7fd47049227ab1a5a7a626",
+  "target_id": "proposition"
+}

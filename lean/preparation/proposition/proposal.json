@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "The concurrence is then given by $C(\\rho)=\\max\\{0,\\lambda_1-\\lambda_2-\\lambda_3-\\lambda_4\\}$.",
+      "id": "woottersConcurrence",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ ρ : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ,\n    ρ.PosSemidef → Matrix.trace ρ = 1 →\n    let r := spinFlipRadii ρ\n    twoQubitConcurrence ρ = max 0 (2 * maximumRadius r - ∑ i, r i)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-bbff4670ac7e82317b64cc8d7ec8f7aacb24fec0",
+  "reading": {
+    "en": {
+      "contribution": "Express the source result as a closed Lean proposition.",
+      "credit": "William K. Wootters proved the formula and its general convex-roof characterization in his 1997 preprint and 1998 journal article. Yang, Xu, Fei and Luo use it in Example three.",
+      "motivation": "The source applies this prior theorem to compute the noise samples. The spectral representation agrees with Wootters’s original Hermitian matrix formula and includes singular density matrices.",
+      "statement": "For every two-qubit density matrix $\\rho$, its convex-roof concurrence equals $\\max(0,r_1-r_2-r_3-r_4)$, where the $r_i$ are the decreasingly ordered square roots of the eigenvalues of $\\rho\\widetilde\\rho$, and $\\widetilde\\rho=(Y\\otimes Y)\\overline\\rho(Y\\otimes Y)$.",
+      "title": "Wootters formula for two-qubit concurrence"
+    },
+    "zh": {
+      "contribution": "将原文结论写成可核验的 Lean 命题。",
+      "credit": "保留原论文和所引早期定理的出处。",
+      "motivation": "核验有限维纠缠度量的精确数学结论。",
+      "statement": "对任意两量子比特密度矩阵 $\\rho$，凸顶并发度等于 $\\max(0,r_1-r_2-r_3-r_4)$，其中 $r_i$ 是 $\\rho\\widetilde\\rho$ 的特征值平方根按降序排列，$\\widetilde\\rho=(Y\\otimes Y)\\overline\\rho(Y\\otimes Y)$.",
+      "title": "两量子比特混态的 Wootters 并发度公式"
+    }
+  },
+  "repository": "lean4human/L4H-20261221-213345-F78D-WoottersConcurrence",
+  "review_scope": {
+    "boundary_cases": "All normalized inputs in the stated finite dimensions, including zero Schmidt coefficients and rank-deficient states, are included. The denominator is positive by the dimension hypotheses.",
+    "correspondence": {
+      "conclusion": "For every two-qubit density matrix $\\rho$, its convex-roof concurrence equals $\\max(0,r_1-r_2-r_3-r_4)$, where the $r_i$ are the decreasingly ordered square roots of the eigenvalues of $\\rho\\widetilde\\rho$, and $\\widetilde\\rho=(Y\\otimes Y)\\overline\\rho(Y\\otimes Y)$.",
+      "correspondence": "The source applies this prior theorem to compute the noise samples. The spectral representation agrees with Wootters’s original Hermitian matrix formula and includes singular density matrices.",
+      "definitions": "Concurrence of a pure branch is twice the absolute value of the determinant of its coefficient matrix. Mixed concurrence is its finite convex roof. The roots are computed as singular values of the product of the positive square roots of the density and spin-flipped density. The maximum root is used to express the decreasing-order formula.",
+      "hypotheses": "Concurrence of a pure branch is twice the absolute value of the determinant of its coefficient matrix. Mixed concurrence is its finite convex roof. The roots are computed as singular values of the product of the positive square roots of the density and spin-flipped density. The maximum root is used to express the decreasing-order formula.",
+      "reviewer": "site-review-b3SxODJvikG2wv6K48ECi1WgLbwdvED2DYveakrun_s",
+      "scope": "Page 7, Section III, Example 3, Wootters concurrence formula",
+      "source_statement": "For every two-qubit density matrix $\\rho$, its convex-roof concurrence equals $\\max(0,r_1-r_2-r_3-r_4)$, where the $r_i$ are the decreasingly ordered square roots of the eigenvalues of $\\rho\\widetilde\\rho$, and $\\widetilde\\rho=(Y\\otimes Y)\\overline\\rho(Y\\otimes Y)$."
+    },
+    "dependencies": "Mathlib finite matrices, real square roots, finite sums and the spectrum of Hermitian matrices as applicable.",
+    "domains": "Concurrence of a pure branch is twice the absolute value of the determinant of its coefficient matrix. Mixed concurrence is its finite convex roof. The roots are computed as singular values of the product of the positive square roots of the density and spin-flipped density. The maximum root is used to express the decreasing-order formula.",
+    "nonvacuity": "A normalized computational product state supplies an admissible branch; ordinary pure-state decompositions provide valid density matrices.",
+    "preparer": "site-publication-bbff4670ac7e82317b64cc8d7ec8f7aacb24fec0",
+    "reviewer": "site-review-b3SxODJvikG2wv6K48ECi1WgLbwdvED2DYveakrun_s",
+    "source_sha256": "a3af9f3fdd7ec6dcc3b4996ebbda87b55e90a01bbc7fd47049227ab1a5a7a626",
+    "target_digest": "78fabd001b6948c59d06a221ac5d938e9ccbe3aabc9665180e2f88c9ff4723fc"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "William K. Wootters"
+    ],
+    "locator": "Page 7, Section III, Example 3, Wootters concurrence formula",
+    "path": "README.md",
+    "prior_credit": "William K. Wootters proved the formula and its general convex-roof characterization in his 1997 preprint and 1998 journal article. Yang, Xu, Fei and Luo use it in Example three.",
+    "revision": "bbff4670ac7e82317b64cc8d7ec8f7aacb24fec0",
+    "sha256": "a3af9f3fdd7ec6dcc3b4996ebbda87b55e90a01bbc7fd47049227ab1a5a7a626"
+  },
+  "source_digest": "a3af9f3fdd7ec6dcc3b4996ebbda87b55e90a01bbc7fd47049227ab1a5a7a626",
+  "sources": {
+    "README.md": {
+      "sha256": "a3af9f3fdd7ec6dcc3b4996ebbda87b55e90a01bbc7fd47049227ab1a5a7a626"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.Matrix.Spectrum\nimport Mathlib.Analysis.CStarAlgebra.CStarMatrix\nimport Mathlib.Analysis.Matrix.Order\nimport Mathlib.Analysis.Real.Sqrt\n\nopen scoped BigOperators ComplexOrder MatrixOrder CStarAlgebra\n\nnoncomputable def giniFromSpectrum {I : Type*} [Fintype I] (spectrum : I → ℝ) : ℝ :=\n  1 - ((∑ p : I × I, |spectrum p.1 - spectrum p.2|) / 2) / ((Fintype.card I : ℝ) - 1)\n\nnoncomputable def rectangularTraceNorm {I J : Type*} [Fintype I] [Fintype J]\n    [DecidableEq I] (A : Matrix I J ℂ) : ℝ :=\n  ∑ i, Real.sqrt ((Matrix.isHermitian_mul_conjTranspose_self A).eigenvalues i)\n\nnoncomputable def pureGini {A B : Type*} [Fintype A] [Fintype B]\n    [DecidableEq A] [DecidableEq B] (C : Matrix A B ℂ) : ℝ :=\n  if Fintype.card A ≤ Fintype.card B then\n    giniFromSpectrum (Matrix.isHermitian_mul_conjTranspose_self C).eigenvalues\n  else\n    giniFromSpectrum (Matrix.isHermitian_mul_conjTranspose_self C.conjTranspose).eigenvalues\n\ndef normalizedBranch {A B : Type*} [Fintype A] [Fintype B]\n    (C : Matrix A B ℂ) : Prop :=\n  (∑ a, ∑ b, Complex.normSq (C a b)) = 1\n\ndef branchDensity {A B : Type*} (C : Matrix A B ℂ) : Matrix (A × B) (A × B) ℂ :=\n  fun i j => C i.1 i.2 * star (C j.1 j.2)\n\ndef giniEnsembleCosts {A B : Type*} [Fintype A] [Fintype B]\n    [DecidableEq A] [DecidableEq B] (ρ : Matrix (A × B) (A × B) ℂ) : Set ℝ :=\n  { cost | ∃ (n : ℕ) (w : Fin n → ℝ) (C : Fin n → Matrix A B ℂ),\n    (∀ i, 0 ≤ w i) ∧ (∑ i, w i) = 1 ∧ (∀ i, normalizedBranch (C i)) ∧\n    (∀ a b, (∑ i, (w i : ℂ) * branchDensity (C i) a b) = ρ a b) ∧\n    cost = ∑ i, w i * pureGini (C i) }\n\nnoncomputable def mixedGini {A B : Type*} [Fintype A] [Fintype B]\n    [DecidableEq A] [DecidableEq B] (ρ : Matrix (A × B) (A × B) ℂ) : ℝ :=\n  sInf (giniEnsembleCosts ρ)\n\ndef partialTransposeA {A B : Type*} (ρ : Matrix (A × B) (A × B) ℂ) :\n    Matrix (A × B) (A × B) ℂ :=\n  fun i j => ρ (j.1, i.2) (i.1, j.2)\n\ndef realignment {A B : Type*} (ρ : Matrix (A × B) (A × B) ℂ) :\n    Matrix (A × A) (B × B) ℂ :=\n  fun i j => ρ (i.1, j.1) (i.2, j.2)\n\nnoncomputable def giniLowerFunction (d : ℕ) (x : ℝ) : ℝ :=\n  1 - Real.sqrt (1 - ((x - 1) / ((d : ℝ) - 1))^2)\n\nnoncomputable def bellBranch (b : Fin 4) : Matrix (Fin 2) (Fin 2) ℂ :=\n  fun i j =>\n    (1 / (Real.sqrt 2 : ℂ)) *\n      if b = 0 then (if i = j then 1 else 0)\n      else if b = 1 then (if i = j then (if i = 0 then 1 else -1) else 0)\n      else if b = 2 then (if i ≠ j then 1 else 0)\n      else (if i ≠ j then (if i = 0 then 1 else -1) else 0)\n\nnoncomputable def bellDiagonalState (p : Fin 4 → ℝ) : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ :=\n  fun a b => ∑ j, (p j : ℂ) * branchDensity (bellBranch j) a b\n\nnoncomputable def bellMaxProbability (p : Fin 4 → ℝ) : ℝ :=\n  max (max (p 0) (p 1)) (max (p 2) (p 3))\n\nnoncomputable def concurrenceCosts (ρ : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ) : Set ℝ :=\n  {cost | ∃ (n : ℕ) (weights : Fin n → ℝ) (C : Fin n → Matrix (Fin 2) (Fin 2) ℂ),\n    (∀ i, 0 ≤ weights i) ∧ (∑ i, weights i) = 1 ∧ (∀ i, normalizedBranch (C i)) ∧\n    (∀ a b, (∑ i, (weights i : ℂ) * branchDensity (C i) a b) = ρ a b) ∧\n    cost = ∑ i, weights i * (2 * ‖(C i).det‖) }\n\nnoncomputable def twoQubitConcurrence (ρ : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ) : ℝ :=\n  sInf (concurrenceCosts ρ)\n\ndef pauliYMatrix : Matrix (Fin 2) (Fin 2) ℂ :=\n  fun i j => if i = j then 0 else if i = 0 then -Complex.I else Complex.I\n\ndef spinFlipOperator : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ :=\n  fun i j => pauliYMatrix i.1 j.1 * pauliYMatrix i.2 j.2\n\ndef spinFlip (ρ : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ) :\n    Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ :=\n  spinFlipOperator * ρ.map star * spinFlipOperator\n\nnoncomputable def spinFlipRadii (ρ : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ) :\n    (Fin 2 × Fin 2) → ℝ :=\n  let R := CFC.sqrt ρ * CFC.sqrt (spinFlip ρ)\n  fun i => Real.sqrt ((Matrix.isHermitian_mul_conjTranspose_self R).eigenvalues i)\n\nnoncomputable def maximumRadius (r : (Fin 2 × Fin 2) → ℝ) : ℝ :=\n  max (max (r (0,0)) (r (0,1))) (max (r (1,0)) (r (1,1)))\n\ndef wishpool_target_prop : Prop :=\n  ∀ ρ : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ,\n    ρ.PosSemidef → Matrix.trace ρ = 1 →\n    let r := spinFlipRadii ρ\n    twoQubitConcurrence ρ = max 0 (2 * maximumRadius r - ∑ i, r i)\n",
+    "state": "preparing",
+    "target_digest": "78fabd001b6948c59d06a221ac5d938e9ccbe3aabc9665180e2f88c9ff4723fc"
+  },
+  "target_id": "proposition"
+}
