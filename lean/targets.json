@@ -9,5 +9,33 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261221-213345-F78D-WoottersConcurrence",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "78fabd001b6948c59d06a221ac5d938e9ccbe3aabc9665180e2f88c9ff4723fc",
+      "source": {
+        "revision": "bbff4670ac7e82317b64cc8d7ec8f7aacb24fec0",
+        "path": "README.md",
+        "sha256": "a3af9f3fdd7ec6dcc3b4996ebbda87b55e90a01bbc7fd47049227ab1a5a7a626",
+        "authors": [
+          "William K. Wootters"
+        ],
+        "locator": "Page 7, Section III, Example 3, Wootters concurrence formula",
+        "prior_credit": "William K. Wootters proved the formula and its general convex-roof characterization in his 1997 preprint and 1998 journal article. Yang, Xu, Fei and Luo use it in Example three."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every two-qubit density matrix $\\rho$, its convex-roof concurrence equals $\\max(0,r_1-r_2-r_3-r_4)$, where the $r_i$ are the decreasingly ordered square roots of the eigenvalues of $\\rho\\widetilde\\rho$, and $\\widetilde\\rho=(Y\\otimes Y)\\overline\\rho(Y\\otimes Y)$.",
+          "title": "Wootters formula for two-qubit concurrence",
+          "value": "The source applies this prior theorem to compute the noise samples. The spectral representation agrees with Wootters’s original Hermitian matrix formula and includes singular density matrices."
+        },
+        "zh": {
+          "statement": "对任意两量子比特密度矩阵 $\\rho$，凸顶并发度等于 $\\max(0,r_1-r_2-r_3-r_4)$，其中 $r_i$ 是 $\\rho\\widetilde\\rho$ 的特征值平方根按降序排列，$\\widetilde\\rho=(Y\\otimes Y)\\overline\\rho(Y\\otimes Y)$.",
+          "title": "两量子比特混态的 Wootters 并发度公式",
+          "value": "按照原文给出有限维数学模型，并保存完整定义和证明范围。"
+        }
+      }
+    }
+  }
 }
